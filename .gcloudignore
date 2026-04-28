@@ -1,0 +1,9 @@
+node_modules
+dist
+.git
+.vscode
+.gemini
+Dockerfile
+.dockerignore
+.gcloudignore
+package-lock.json
